@@ -1,0 +1,3 @@
+TenantId: c98a79ca-5a9a-4791-a243-f06afd67464d
+ClientId: ed0a7725-428a-4768-acdc-861eadfff031
+ClientSecret: A5a8Q~uvMlMjsZ1zHb_ZVqohQ2Njz0V3nWiXAaxz

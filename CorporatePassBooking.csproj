@@ -1,0 +1,1011 @@
+﻿<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{666A181A-C098-4019-B7F4-4578D555D842}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CorporatePassBooking</RootNamespace>
+    <AssemblyName>CorporatePassBooking</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44306</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <WebGreaseLibPath>packages\WebGrease.1.5.2\lib</WebGreaseLibPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit, Version=3.0.30512.20315, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OEEContact\bin\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="AntiXssLibrary, Version=3.1.5010.41152, Culture=neutral, PublicKeyToken=d127efab8a9c114f, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Lib\AntiXssLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime, Version=3.4.1.9004, Culture=neutral, PublicKeyToken=eb42632606e9261f, processorArchitecture=MSIL">
+      <HintPath>packages\Antlr.3.4.1.9004\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Azure.Core, Version=1.38.0.0, Culture=neutral, PublicKeyToken=92742159e12e44c8, processorArchitecture=MSIL">
+      <HintPath>packages\Azure.Core.1.38.0\lib\net472\Azure.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Azure.Identity, Version=1.11.1.0, Culture=neutral, PublicKeyToken=92742159e12e44c8, processorArchitecture=MSIL">
+      <HintPath>packages\Azure.Identity.1.11.1\lib\netstandard2.0\Azure.Identity.dll</HintPath>
+    </Reference>
+    <Reference Include="Azure.Security.KeyVault.Certificates, Version=4.6.0.0, Culture=neutral, PublicKeyToken=92742159e12e44c8, processorArchitecture=MSIL">
+      <HintPath>packages\Azure.Security.KeyVault.Certificates.4.6.0\lib\netstandard2.0\Azure.Security.KeyVault.Certificates.dll</HintPath>
+    </Reference>
+    <Reference Include="Azure.Security.KeyVault.Secrets, Version=4.6.0.0, Culture=neutral, PublicKeyToken=92742159e12e44c8, processorArchitecture=MSIL">
+      <HintPath>packages\Azure.Security.KeyVault.Secrets.4.6.0\lib\netstandard2.0\Azure.Security.KeyVault.Secrets.dll</HintPath>
+    </Reference>
+    <Reference Include="CommonHelpers, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Lib\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Cryptography.Internal, Version=2.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNetCore.Cryptography.Internal.2.1.0\lib\netstandard2.0\Microsoft.AspNetCore.Cryptography.Internal.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.DataProtection, Version=2.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNetCore.DataProtection.2.1.0\lib\netstandard2.0\Microsoft.AspNetCore.DataProtection.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.DataProtection.Abstractions, Version=2.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNetCore.DataProtection.Abstractions.2.1.0\lib\netstandard2.0\Microsoft.AspNetCore.DataProtection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Hosting.Abstractions, Version=2.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNetCore.Hosting.Abstractions.2.1.0\lib\netstandard2.0\Microsoft.AspNetCore.Hosting.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Hosting.Server.Abstractions, Version=2.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNetCore.Hosting.Server.Abstractions.2.1.0\lib\netstandard2.0\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Http.Abstractions, Version=2.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNetCore.Http.Abstractions.2.1.0\lib\netstandard2.0\Microsoft.AspNetCore.Http.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Http.Features, Version=2.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNetCore.Http.Features.2.1.0\lib\netstandard2.0\Microsoft.AspNetCore.Http.Features.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.AsyncInterfaces.6.0.0\lib\net461\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Extensions.Caching.Abstractions, Version=2.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Caching.Abstractions.2.1.0\lib\netstandard2.0\Microsoft.Extensions.Caching.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Caching.Memory, Version=2.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Caching.Memory.2.1.0\lib\netstandard2.0\Microsoft.Extensions.Caching.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration, Version=3.1.24.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Configuration.3.1.24\lib\netstandard2.0\Microsoft.Extensions.Configuration.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Abstractions, Version=3.1.24.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Configuration.Abstractions.3.1.24\lib\netstandard2.0\Microsoft.Extensions.Configuration.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Binder, Version=3.1.3.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Configuration.Binder.3.1.3\lib\netstandard2.0\Microsoft.Extensions.Configuration.Binder.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.EnvironmentVariables, Version=2.2.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Configuration.EnvironmentVariables.2.2.4\lib\netstandard2.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.FileExtensions, Version=3.1.24.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Configuration.FileExtensions.3.1.24\lib\netstandard2.0\Microsoft.Extensions.Configuration.FileExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Json, Version=3.1.24.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Configuration.Json.3.1.24\lib\netstandard2.0\Microsoft.Extensions.Configuration.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection, Version=3.1.3.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.DependencyInjection.3.1.3\lib\net461\Microsoft.Extensions.DependencyInjection.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=3.1.3.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.DependencyInjection.Abstractions.3.1.3\lib\netstandard2.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.FileProviders.Abstractions, Version=3.1.24.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.FileProviders.Abstractions.3.1.24\lib\netstandard2.0\Microsoft.Extensions.FileProviders.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.FileProviders.Physical, Version=3.1.24.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.FileProviders.Physical.3.1.24\lib\netstandard2.0\Microsoft.Extensions.FileProviders.Physical.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.FileSystemGlobbing, Version=3.1.24.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.FileSystemGlobbing.3.1.24\lib\netstandard2.0\Microsoft.Extensions.FileSystemGlobbing.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Hosting.Abstractions, Version=2.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Hosting.Abstractions.2.1.0\lib\netstandard2.0\Microsoft.Extensions.Hosting.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Http, Version=3.1.3.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Http.3.1.3\lib\netstandard2.0\Microsoft.Extensions.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging, Version=3.1.3.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Logging.3.1.3\lib\netstandard2.0\Microsoft.Extensions.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=3.1.3.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Logging.Abstractions.3.1.3\lib\netstandard2.0\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Options, Version=3.1.3.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Options.3.1.3\lib\netstandard2.0\Microsoft.Extensions.Options.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Options.ConfigurationExtensions, Version=2.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Options.ConfigurationExtensions.2.1.0\lib\netstandard2.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives, Version=3.1.24.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Primitives.3.1.24\lib\netstandard2.0\Microsoft.Extensions.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Graph, Version=4.36.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Graph.4.36.0\lib\net462\Microsoft.Graph.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Graph.Core, Version=2.0.11.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Graph.Core.2.0.11\lib\net462\Microsoft.Graph.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Identity.Abstractions, Version=5.3.0.0, Culture=neutral, PublicKeyToken=0a613f4dd989e8ae, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Identity.Abstractions.5.3.0\lib\net462\Microsoft.Identity.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Identity.Client, Version=4.61.0.0, Culture=neutral, PublicKeyToken=0a613f4dd989e8ae, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Identity.Client.4.61.0\lib\net462\Microsoft.Identity.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Identity.Client.Extensions.Msal, Version=4.60.3.0, Culture=neutral, PublicKeyToken=0a613f4dd989e8ae, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Identity.Client.Extensions.Msal.4.60.3\lib\netstandard2.0\Microsoft.Identity.Client.Extensions.Msal.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Identity.Web.Certificate, Version=2.18.1.0, Culture=neutral, PublicKeyToken=0a613f4dd989e8ae, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Identity.Web.Certificate.2.18.1\lib\net472\Microsoft.Identity.Web.Certificate.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Identity.Web.Certificateless, Version=2.18.1.0, Culture=neutral, PublicKeyToken=0a613f4dd989e8ae, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Identity.Web.Certificateless.2.18.1\lib\netstandard2.0\Microsoft.Identity.Web.Certificateless.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Identity.Web.Diagnostics, Version=2.18.1.0, Culture=neutral, PublicKeyToken=0a613f4dd989e8ae, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Identity.Web.Diagnostics.2.18.1\lib\net472\Microsoft.Identity.Web.Diagnostics.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Identity.Web.MicrosoftGraph, Version=2.18.1.0, Culture=neutral, PublicKeyToken=0a613f4dd989e8ae, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Identity.Web.MicrosoftGraph.2.18.1\lib\net472\Microsoft.Identity.Web.MicrosoftGraph.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Identity.Web.OWIN, Version=2.18.1.0, Culture=neutral, PublicKeyToken=0a613f4dd989e8ae, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Identity.Web.OWIN.2.18.1\lib\net472\Microsoft.Identity.Web.OWIN.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Identity.Web.TokenAcquisition, Version=2.18.1.0, Culture=neutral, PublicKeyToken=0a613f4dd989e8ae, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Identity.Web.TokenAcquisition.2.18.1\lib\net472\Microsoft.Identity.Web.TokenAcquisition.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Identity.Web.TokenCache, Version=2.18.1.0, Culture=neutral, PublicKeyToken=0a613f4dd989e8ae, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Identity.Web.TokenCache.2.18.1\lib\net472\Microsoft.Identity.Web.TokenCache.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel, Version=3.5.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Lib\Microsoft.IdentityModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Abstractions, Version=6.35.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.Abstractions.6.35.0\lib\net462\Microsoft.IdentityModel.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.JsonWebTokens, Version=6.35.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.JsonWebTokens.6.35.0\lib\net472\Microsoft.IdentityModel.JsonWebTokens.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Logging, Version=6.35.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.Logging.6.35.0\lib\net472\Microsoft.IdentityModel.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.LoggingExtensions, Version=6.35.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.LoggingExtensions.6.35.0\lib\netstandard2.0\Microsoft.IdentityModel.LoggingExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Protocols, Version=6.35.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.Protocols.6.35.0\lib\net472\Microsoft.IdentityModel.Protocols.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect, Version=6.35.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.Protocols.OpenIdConnect.6.35.0\lib\net472\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Protocols.WsFederation, Version=5.5.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.Protocols.WsFederation.5.5.0\lib\net461\Microsoft.IdentityModel.Protocols.WsFederation.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Tokens, Version=6.35.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.Tokens.6.35.0\lib\net472\Microsoft.IdentityModel.Tokens.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Tokens.Saml, Version=5.5.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.Tokens.Saml.5.5.0\lib\net461\Microsoft.IdentityModel.Tokens.Saml.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Validators, Version=6.35.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.Validators.6.35.0\lib\net472\Microsoft.IdentityModel.Validators.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Xml, Version=5.5.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.Xml.5.5.0\lib\net461\Microsoft.IdentityModel.Xml.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin, Version=4.2.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Owin.4.2.2\lib\net45\Microsoft.Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Host.SystemWeb, Version=4.2.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Owin.Host.SystemWeb.4.2.2\lib\net45\Microsoft.Owin.Host.SystemWeb.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security, Version=4.2.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Owin.Security.4.2.2\lib\net45\Microsoft.Owin.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.ActiveDirectory, Version=4.2.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Owin.Security.ActiveDirectory.4.2.2\lib\net45\Microsoft.Owin.Security.ActiveDirectory.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Cookies, Version=4.2.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Owin.Security.Cookies.4.2.2\lib\net45\Microsoft.Owin.Security.Cookies.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Jwt, Version=4.2.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Owin.Security.Jwt.4.2.2\lib\net45\Microsoft.Owin.Security.Jwt.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.OAuth, Version=4.2.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Owin.Security.OAuth.4.2.2\lib\net45\Microsoft.Owin.Security.OAuth.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.OpenIdConnect, Version=4.2.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Owin.Security.OpenIdConnect.4.2.2\lib\net45\Microsoft.Owin.Security.OpenIdConnect.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.Common, Version=3.1.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.Logging, Version=3.1.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Practices.ObjectBuilder, Version=1.0.51206.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Registry, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Win32.Registry.4.5.0\lib\net461\Microsoft.Win32.Registry.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Owin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=f0ebd12fd5e55cc5, processorArchitecture=MSIL">
+      <HintPath>packages\Owin.1.0\lib\net40\Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="SMU.Security.DPAPI">
+      <HintPath>.\SMU.Security.DPAPI.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ClientModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=92742159e12e44c8, processorArchitecture=MSIL">
+      <HintPath>packages\System.ClientModel.1.0.0\lib\netstandard2.0\System.ClientModel.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Annotations, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.ComponentModel.Annotations.4.7.0\lib\net461\System.ComponentModel.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=4.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Configuration.ConfigurationManager.4.4.1\lib\net461\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=6.0.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Diagnostics.DiagnosticSource.6.0.1\lib\net461\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IdentityModel" />
+    <Reference Include="System.IdentityModel.Tokens.Jwt, Version=6.35.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\System.IdentityModel.Tokens.Jwt.6.35.0\lib\net472\System.IdentityModel.Tokens.Jwt.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.IO.4.3.0\lib\net462\System.IO.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.AccessControl, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.IO.FileSystem.AccessControl.5.0.0\lib\net461\System.IO.FileSystem.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Memory.4.5.4\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory.Data, Version=1.0.2.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Memory.Data.1.0.2\lib\net461\System.Memory.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net" />
+    <Reference Include="System.Net.Http, Version=4.1.1.3, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Net.Http.4.3.4\lib\net46\System.Net.Http.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Net.Http.Formatting, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.WebApi.Client.5.2.7\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest" />
+    <Reference Include="System.Net.Http.WinHttpHandler, Version=6.0.0.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Net.Http.WinHttpHandler.6.0.1\lib\net461\System.Net.Http.WinHttpHandler.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.4.3.0\lib\net462\System.Runtime.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Caching" />
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Security.AccessControl, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.AccessControl.5.0.0\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Algorithms, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.Cryptography.Algorithms.4.3.0\lib\net463\System.Security.Cryptography.Algorithms.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Encoding, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.Cryptography.Encoding.4.3.0\lib\net46\System.Security.Cryptography.Encoding.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Pkcs, Version=7.0.0.2, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.Cryptography.Pkcs.7.0.2\lib\net462\System.Security.Cryptography.Pkcs.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.Cryptography.Primitives.4.3.0\lib\net46\System.Security.Cryptography.Primitives.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.ProtectedData, Version=4.0.5.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.Cryptography.ProtectedData.4.7.0\lib\net461\System.Security.Cryptography.ProtectedData.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.X509Certificates, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.Cryptography.X509Certificates.4.3.0\lib\net461\System.Security.Cryptography.X509Certificates.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Xml, Version=4.0.3.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.Cryptography.Xml.4.7.1\lib\net461\System.Security.Cryptography.Xml.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Permissions, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.Permissions.4.7.0\lib\net461\System.Security.Permissions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.Principal.Windows.5.0.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Text.Encodings.Web, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Encodings.Web.6.0.0\lib\net461\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=6.0.0.5, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Json.6.0.5\lib\net461\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Windows\assembly\GAC_MSIL\System.Web.Entity\3.5.0.0__b77a5c561934e089\System.Web.Entity.dll</HintPath>
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.WebApi.Core.5.2.7\lib\net45\System.Web.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http.WebHost, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.WebApi.WebHost.5.2.7\lib\net45\System.Web.Http.WebHost.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.Mvc.5.2.7\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization, Version=1.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.Razor.3.2.7\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.Mobile" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="WebGrease, Version=1.5.2.14234, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\WebGrease.1.5.2\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AdmBookPass.aspx" />
+    <Content Include="AdmCancelPass.aspx" />
+    <Content Include="collection_reminder_template.html" />
+    <Content Include="Login.aspx" />
+    <Content Include="Logout.aspx" />
+    <Content Include="return_reminder_template.html" />
+    <Content Include="Default.aspx" />
+    <Content Include="error.htm" />
+    <Content Include="Global.asax" />
+    <Content Include="Images\BirdPark.jpg" />
+    <Content Include="Images\blank.gif" />
+    <Content Include="Images\Calendar_scheduleHS.png" />
+    <Content Include="Images\corporatebooking.jpg" />
+    <Content Include="Images\Escape.png" />
+    <Content Include="Images\Flyer.png" />
+    <Content Include="Images\iits.jpg" />
+    <Content Include="Images\info_icon.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-azure\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-black\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-blue\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-green\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-grey\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-orange\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-violet\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\all-yellow\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\azure\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\black\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\black\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\black\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\black\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\black\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\black\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\black\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\black\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\black\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\black\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\black\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\black\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\black\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\black\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\black\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\black\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\black\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\black\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\black\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\black\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\black\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\black\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\black\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\black\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\blue\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\green\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\green\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\green\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\green\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\green\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\green\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\green\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\green\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\green\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\green\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\green\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\green\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\green\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\green\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\green\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\green\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\green\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\green\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\green\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\green\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\green\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\green\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\green\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\green\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\grey\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\orange\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\violet\top-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\bottom-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\bottom-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\bottom-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\ie\bottom-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\ie\bottom-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\ie\bottom-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\ie\middle-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\ie\middle-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\ie\tail-bottom.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\ie\tail-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\ie\tail-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\ie\tail-top.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\ie\top-left.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\ie\top-middle.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\ie\top-right.gif" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\middle-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\middle-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\tail-bottom.png" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\tail-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\tail-right.png" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\tail-top.png" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\top-left.png" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\top-middle.png" />
+    <Content Include="Images\jquerybubblepopup-theme\yellow\top-right.png" />
+    <Content Include="Images\listheadergrad.gif" />
+    <Content Include="Images\NightSafari.png" />
+    <Content Include="Images\RiverSafari.jpg" />
+    <Content Include="Images\RiverSafariRide.jpg" />
+    <Content Include="Images\ScienceCentre.jpg" />
+    <Content Include="Images\Search.png" />
+    <Content Include="Images\Sentosa.jpg" />
+    <Content Include="Images\topshape.jpg" />
+    <Content Include="Images\warning.jpg" />
+    <Content Include="Images\WildWildWet.jpg" />
+    <Content Include="Images\Zoo.bmp" />
+    <Content Include="Styles.css" />
+    <Content Include="Styles1.css" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdmBookPass.aspx.cs">
+      <DependentUpon>AdmBookPass.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdmBookPass.aspx.designer.cs">
+      <DependentUpon>AdmBookPass.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdmCancelPass.aspx.cs">
+      <DependentUpon>AdmCancelPass.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdmCancelPass.aspx.designer.cs">
+      <DependentUpon>AdmCancelPass.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessRules\CorporatePasses.cs" />
+    <Compile Include="BusinessRules\Staff.cs" />
+    <Compile Include="Common\Helper.cs" />
+    <Compile Include="EntraId.cs" />
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Logout.aspx.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Logout.aspx.designer.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Startup.cs" />
+    <Compile Include="Utility.cs" />
+    <Compile Include="Default.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Models\CorporatePasses.cs">
+      <DependentUpon>CorporatePasses.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Models\CorporatePasses.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CorporatePasses.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Models\StaffDB.cs">
+      <DependentUpon>StaffDB.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Models\StaffDB.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>StaffDB.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Models\CorporatePasses.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>CorporatePasses.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\PublishProfiles\FolderProfile.pubxml" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\jquerybubblepopup-theme\all-black\ie\Thumbs.db" />
+    <None Include="Images\jquerybubblepopup-theme\all-black\Thumbs.db" />
+    <None Include="Images\jquerybubblepopup-theme\green\Thumbs.db" />
+    <None Include="Images\jquerybubblepopup-theme\orange\Thumbs.db" />
+    <None Include="Images\jquerybubblepopup-theme\violet\Thumbs.db" />
+    <None Include="Images\jquerybubblepopup-theme\yellow\Thumbs.db" />
+    <None Include="Images\Thumbs.db" />
+    <None Include="Models\CorporatePasses.dbml.layout">
+      <DependentUpon>CorporatePasses.dbml</DependentUpon>
+    </None>
+    <None Include="Models\StaffDB.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>StaffDB.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Copy of Web.config" />
+    <None Include="Models\StaffDB.dbml.layout">
+      <DependentUpon>StaffDB.dbml</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Code\" />
+    <Folder Include="App_Data\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>3928</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44306/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Import Project="packages\System.Text.Json.6.0.5\build\System.Text.Json.targets" Condition="Exists('packages\System.Text.Json.6.0.5\build\System.Text.Json.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\System.Text.Json.6.0.5\build\System.Text.Json.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\System.Text.Json.6.0.5\build\System.Text.Json.targets'))" />
+  </Target>
+</Project>

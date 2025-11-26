@@ -1,0 +1,254 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database Name="SMUDAP" Class="CorporatePassesDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="WebSettings" ConnectionString="Data Source=192.9.200.17;Initial Catalog=SMUDAP;User ID=sa; Password=Admin1234!" SettingsObjectName="System.Configuration.ConfigurationManager.ConnectionStrings" SettingsPropertyName="SMUDAPConnectionString" Provider="System.Data.SqlClient" />
+  <Function Name="dbo.CSP_CorpPassAvailableNo" Method="CSP_CorpPassAvailableNo">
+    <Parameter Name="Month" Parameter="month" Type="System.String" DbType="VarChar(10)" />
+    <Parameter Name="Year" Parameter="year" Type="System.String" DbType="VarChar(10)" />
+    <Parameter Name="CorpPassID" Parameter="corpPassID" Type="System.Int32" DbType="Int" />
+    <ElementType Name="CSP_CorpPassAvailableNoResult">
+      <Column Name="bookingDt" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="availablePasses" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="reqNoPass" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="reqADAcct" Type="System.String" DbType="VarChar(30)" CanBeNull="true" />
+      <Column Name="reqNm" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="reqTel" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_CorpPassAvailableNoByDt" Method="CSP_CorpPassAvailableNoByDt">
+    <Parameter Name="LoanDt" Parameter="loanDt" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="CorpPassID" Parameter="corpPassID" Type="System.Int32" DbType="Int" />
+    <Parameter Name="AvailPassNo" Parameter="availPassNo" Type="System.Int32" DbType="Int" Direction="InOut" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.CSP_CorpPassBlockoutExists" Method="CSP_CorpPassBlockoutExists">
+    <Parameter Name="LoanDt" Parameter="loanDt" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="ReturnDt" Parameter="returnDt" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="CorpPassID" Parameter="corpPassID" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Result" Parameter="result" Type="System.Boolean" DbType="Bit" Direction="InOut" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.CSP_CorpPassReqDelete" Method="CSP_CorpPassReqDelete">
+    <Parameter Name="CorpPassReqID" Parameter="corpPassReqID" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.CSP_CorpPassReqForByYr" Method="CSP_CorpPassReqForByYr">
+    <Parameter Name="LoanYr" Parameter="loanYr" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ReqADAcct" Parameter="reqADAcct" Type="System.String" DbType="VarChar(30)" />
+    <Parameter Name="BookingsNo" Parameter="bookingsNo" Type="System.Int32" DbType="Int" Direction="InOut" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.CSP_CorpPassReqInsert" Method="CSP_CorpPassReqInsert">
+    <Parameter Name="ResCsp" Parameter="resCsp" Type="System.Int32" DbType="Int" Direction="InOut" />
+    <Parameter Name="CorpPassID" Parameter="corpPassID" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ReqADAcct" Parameter="reqADAcct" Type="System.String" DbType="VarChar(30)" />
+    <Parameter Name="ReqNm" Parameter="reqNm" Type="System.String" DbType="VarChar(100)" />
+    <Parameter Name="ReqTel" Parameter="reqTel" Type="System.String" DbType="VarChar(20)" />
+    <Parameter Name="ReqNoPass" Parameter="reqNoPass" Type="System.Int16" DbType="SmallInt" />
+    <Parameter Name="LoanDt" Parameter="loanDt" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="ExpectedCollectDt" Parameter="expectedCollectDt" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="ExpectedReturnDt" Parameter="expectedReturnDt" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="CreatedBy" Parameter="createdBy" Type="System.String" DbType="VarChar(30)" />
+    <Parameter Name="ModifiedBy" Parameter="modifiedBy" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.CSP_CorpPassReqMaxPerPax" Method="CSP_CorpPassReqMaxPerPax">
+    <Parameter Name="LoanDt" Parameter="loanDt" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="CorpPassID" Parameter="corpPassID" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ReqADAcct" Parameter="reqADAcct" Type="System.String" DbType="VarChar(30)" />
+    <Parameter Name="AvailPassNo" Parameter="availPassNo" Type="System.Int32" DbType="Int" Direction="InOut" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.CSP_CorpPassReqSelectAll" Method="CSP_CorpPassReqSelectAll">
+    <ElementType Name="CSP_CorpPassReqSelectAllResult">
+      <Column Name="CorpPassReqID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CorpPassID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ReqADAcct" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqNm" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqTel" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqNoPass" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="LoanDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ExpectedCollectDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ExpectedReturnDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ActualCollectDt" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ActualReturnDt" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="IsPenalized" Type="System.Char" DbType="Char(1) NOT NULL" CanBeNull="false" />
+      <Column Name="Remarks" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="CreatedBy" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_CorpPassReqSelectByID" Method="CSP_CorpPassReqSelectByID">
+    <Parameter Name="CorpPassReqID" Parameter="corpPassReqID" Type="System.Int32" DbType="Int" />
+    <ElementType Name="CSP_CorpPassReqSelectByIDResult">
+      <Column Name="CorpPassReqID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CorpPassID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ReqADAcct" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqNm" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqTel" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqNoPass" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="LoanDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ExpectedCollectDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ExpectedReturnDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ActualCollectDt" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ActualReturnDt" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="IsPenalized" Type="System.Char" DbType="Char(1) NOT NULL" CanBeNull="false" />
+      <Column Name="Remarks" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="CreatedBy" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_CorpPassReqSelectByLoanPeriod" Method="CSP_CorpPassReqSelectByLoanPeriod">
+    <Parameter Name="LoanDt" Parameter="loanDt" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="CorpPassID" Parameter="corpPassID" Type="System.Int32" DbType="Int" />
+    <ElementType Name="CSP_CorpPassReqSelectByLoanPeriodResult">
+      <Column Name="ReqNoPass" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="ReqADAcct" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqNm" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqTel" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_CorpPassReqSelectByLoanPeriodReqADAcct" Method="CSP_CorpPassReqSelectByLoanPeriodReqADAcct">
+    <Parameter Name="LoanDt" Parameter="loanDt" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="ReqADAcct" Parameter="reqADAcct" Type="System.String" DbType="VarChar(30)" />
+    <ElementType Name="CSP_CorpPassReqSelectByLoanPeriodReqADAcctResult">
+      <Column Name="CorpPassReqID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CorpPassID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ReqADAcct" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqNm" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqTel" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqNoPass" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="LoanDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ExpectedCollectDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ExpectedReturnDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ActualCollectDt" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ActualReturnDt" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="IsPenalized" Type="System.Char" DbType="Char(1) NOT NULL" CanBeNull="false" />
+      <Column Name="Remarks" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_CorpPassReqSelectByReqADAcct" Method="CSP_CorpPassReqSelectByReqADAcct">
+    <Parameter Name="ReqADAcct" Parameter="reqADAcct" Type="System.String" DbType="VarChar(30)" />
+    <ElementType Name="CSP_CorpPassReqSelectByReqADAcctResult">
+      <Column Name="CorpPassReqID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CorpPassID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CorpPassNm" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqADAcct" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqNm" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqTel" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ReqNoPass" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="LoanDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ExpectedCollectDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ExpectedReturnDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ActualCollectDt" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ActualReturnDt" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="IsPenalized" Type="System.Char" DbType="Char(1) NOT NULL" CanBeNull="false" />
+      <Column Name="Remarks" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />      
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_CorpPassSelectAll" Method="CSP_CorpPassSelectAll">
+    <ElementType Name="CSP_CorpPassSelectAllResult">
+      <Column Name="CorpPassID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CorpPassNm" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="Description" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="TotalAvail" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="MaxPerPax" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="ValidFrom" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ValidTo" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedBy" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_CorpPassSelectByID" Method="CSP_CorpPassSelectByID">
+    <Parameter Name="CorpPassID" Parameter="corpPassID" Type="System.Int32" DbType="Int" />
+    <ElementType Name="CSP_CorpPassSelectByIDResult">
+      <Column Name="CorpPassID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CorpPassNm" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="Description" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="TotalAvail" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="MaxPerPax" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="ValidFrom" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ValidTo" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedBy" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_CorpPassSelectCurr" Method="CSP_CorpPassSelectCurr">
+    <Parameter Name="Dt" Parameter="dt" Type="System.DateTime" DbType="DateTime" />
+    <ElementType Name="CSP_CorpPassSelectCurrResult">
+      <Column Name="CorpPassID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CorpPassNm" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="Description" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="TotalAvail" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="MaxPerPax" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="ValidFrom" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ValidTo" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedBy" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_CorpPassSelectMaxPerPax" Method="CSP_CorpPassSelectMaxPerPax">
+    <Parameter Name="Dt" Parameter="dt" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="MaxPerPax" Parameter="maxPerPax" Type="System.Int32" DbType="Int" Direction="InOut" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.CSP_CorpPassSelectSMUFacultyAdmin" Method="CSP_CorpPassSelectSMUFacultyAdmin">
+    <Parameter Name="NTLogin" Parameter="nTLogin" Type="System.String" DbType="VarChar(30)" />
+    <ElementType Name="CSP_CorpPassSelectSMUFacultyAdminResult">
+      <Column Name="ACTIVE_NUM" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="FULLNAME" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="EMAIL_ADDRESS" Type="System.String" DbType="VarChar(75)" CanBeNull="true" />
+      <Column Name="NTLOGIN" Type="System.String" DbType="VarChar(82)" CanBeNull="true" />
+      <Column Name="TEL_N" Type="System.String" DbType="VarChar(30)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_HolidayCorpPassLoanPeriod" Method="CSP_HolidayCorpPassLoanPeriod">
+    <Parameter Name="Dt" Parameter="dt" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="Direction" Parameter="direction" Type="System.Int32" DbType="Int" />
+    <Parameter Name="returnDt" Type="System.DateTime" DbType="DateTime" Direction="InOut" />
+    <ElementType Name="CSP_HolidayCorpPassLoanPeriodResult">
+      <Column Name="Column1" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_HolidayExists" Method="CSP_HolidayExists">
+    <Parameter Name="Dt" Parameter="dt" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="returnVal" Type="System.Boolean" DbType="Bit" Direction="InOut" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.CSP_HolidaySelect" Method="CSP_HolidaySelect">
+    <Parameter Name="Month" Parameter="month" Type="System.String" DbType="VarChar(10)" />
+    <Parameter Name="Year" Parameter="year" Type="System.String" DbType="VarChar(10)" />
+    <ElementType Name="CSP_HolidaySelectResult">
+      <Column Name="bookingDt" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="HolidayID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="HolidayNm" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="StartDt" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EndDt" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_HolidaySelectByDt" Method="CSP_HolidaySelectByDt">
+    <Parameter Name="Dt" Parameter="dt" Type="System.DateTime" DbType="DateTime" />
+    <ElementType Name="CSP_HolidaySelectByDtResult">
+      <Column Name="HolidayID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HolidayNm" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="StartDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="EndDt" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CSP_CorpPassReqSelectByReqADAcctPassIDStfName" Method="CSP_CorpPassReqSelectByReqADAcctPassIDStfName">
+    <Parameter Name="ReqADAcct" Parameter="reqADAcct" Type="System.String" DbType="VarChar(30)" />
+    <Parameter Name="CorpPassID" Parameter="corpPassID" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ReqNm" Parameter="reqNm" Type="System.String" DbType="VarChar(100)" />
+    <Return Type="System.Int32" />
+  </Function>
+</Database>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database Name="SMUDAP" Class="StaffDBDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="WebSettings" ConnectionString="Data Source=192.9.200.17;Initial Catalog=SMUDAP;User ID=sa; Password=Admin1234!" SettingsObjectName="System.Configuration.ConfigurationManager.ConnectionStrings" SettingsPropertyName="SMUDAPConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.V_CorpPass_SMUFacultyAdmin" Member="V_CorpPass_SMUFacultyAdmins">
+    <Type Name="V_CorpPass_SMUFacultyAdmin">
+      <Column Name="ActiveNum" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="StaffNtlTxt" Type="System.String" DbType="VarChar(47)" CanBeNull="true" />
+      <Column Name="StaffNm" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="DeptId" Type="System.String" DbType="VarChar(4) NOT NULL" CanBeNull="false" />
+      <Column Name="DeptTxt" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="EmailTxt" Type="System.String" DbType="VarChar(40)" CanBeNull="true" />
+      <Column Name="TelNum" Type="System.String" DbType="VarChar(15)" CanBeNull="true" />
+      <Column Name="EmpNum" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="APPT_C" Type="System.String" DbType="VarChar(2) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+</Database>
